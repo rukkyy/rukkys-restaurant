@@ -9,7 +9,7 @@ def render():
     with ui.element("div").classes(
         "bg-cover bg-center w-screen h-screen flex flex-col"
     ).style(
-        "background-image:url(/assets/restaurant-1.jpg);"
+        "background-image:url(/assets/home1.jpg);"
     ):
     
         # Navbar: 3 sections in a flex row
@@ -36,15 +36,16 @@ def render():
             with ui.row().classes("flex-1 justify-end space-x-4"):
                 ui.html('<i class="fa-brands fa-facebook-f"></i>').classes("text-white text-xl ")
                 ui.html('<i class="fa-brands fa-instagram"></i>').classes("text-white text-xl ")
-                ui.html('<i class="fa-brands fa-x-twitter"></i>').classes("text-xl")
+                ui.html('<i class="fa-brands fa-twitter"></i>').classes("text-white text-xl ")
+            
 
         # Hero content (centered)
         with ui.element("div").classes(
-            "flex flex-col items-center justify-center flex-1"
+            "text-white font-bold text-center bg-black/70 h-full w-full flex flex-col items-center justify-center"
         ):
-            ui.label("Welcome to").classes("text-blue-500 font-sans text-4xl font-bold mb-2")
-            ui.html("<h1 class='text-blue text-6xl font-extrabold mb-6'>Rukkyy's Kitchen</h1>")
-            ui.button("Look Menu").classes("bg-yellow-500 text-white font-semibold px-6 py-3 rounded-full shadow-lg")
+            ui.label("Welcome to").classes("text-wite-500 font-sans text-4xl font-bold mb-6")
+            ui.label("Rukk's Haven").classes("text-white text-6xl font-extrabold mb-10")
+            ui.button("Explore here").classes("bg-yellow-500 text-white font-semibold px-7 py-5 rounded-full shadow-lg")
 
 
 
